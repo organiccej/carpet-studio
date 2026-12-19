@@ -1,29 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CARPET ARCHIVE | CARPET STUDIO</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<style>
-body{margin:0;background:#FBFBFB;color:#121316;font:16px/1.6 "Pretendard Variable",Pretendard,sans-serif}
-.wrap{max-width:1140px;margin:0 auto;padding:28px 24px}
-.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #E5E7EB;padding-bottom:16px;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.card{background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:18px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pair img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
-@media(max-width:800px){.grid{grid-template-columns:1fr}}
-</style>
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CARPET ARCHIVE</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><style>body{margin:0;background:#FBFBFB;color:#121316;font:16px/1.7 sans-serif;word-break:keep-all}.wrap{max-width:1100px;margin:0 auto;padding:28px 24px}.story{background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:20px;margin-bottom:16px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}.pair img{width:100%;aspect-ratio:4/3;max-height:220px;object-fit:cover;border-radius:10px}.chip{padding:7px 14px;border-radius:999px;border:1px solid #E5E7EB;background:#fff;font-weight:700;cursor:pointer;margin-right:6px}.chip.active{background:#1F7F74;color:#fff}.story[hidden]{display:none}</style></head>
 <body><div class="wrap">
-  <div class="top"><strong>CARPET STUDIO ARCHIVE</strong><a href="./">← 메인으로</a></div>
-  <div class="grid">
-    <div class="card"><div class="pair"><img src="assets/case1-before.jpg" alt=""><img src="assets/case1-after.jpg" alt=""></div><h3>부분교체</h3></div>
-    <div class="card"><div class="pair"><img src="assets/case2-before.jpg" alt=""><img src="assets/case2-after.jpg" alt=""></div><h3>조색교체</h3></div>
-    <div class="card"><div class="pair"><img src="assets/case3-before.jpg" alt=""><img src="assets/case3-after.jpg" alt=""></div><h3>신규설치</h3></div>
-    <div class="card"><div class="pair"><img src="assets/case4-before.jpg" alt=""><img src="assets/case4-after.jpg" alt=""></div><h3>대량 설치</h3></div>
-  </div>
-</div></body>
-</html>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px"><strong>CARPET STUDIO ARCHIVE</strong><a href="./">← 메인</a></div>
+  <div id="f"><button class="chip active" data-r="ALL">전체</button><button class="chip" data-r="서울">서울</button><button class="chip" data-r="인천">인천</button><button class="chip" data-r="경기">경기</button><button class="chip" data-r="춘천">춘천</button></div>
+  <article class="story" data-r="서울"><div class="pair"><img src="assets/case1-before.jpg" loading="lazy"><img src="assets/case1-after.jpg" loading="lazy"></div><h3>서울 카펫 교체 사례</h3><p>오피스 동선 중앙 손상 장만 선별 교체.</p></article>
+  <article class="story" data-r="인천"><div class="pair"><img src="assets/case2-before.jpg" loading="lazy"><img src="assets/case2-after.jpg" loading="lazy"></div><h3>인천 카펫 수리 사례</h3><p>상가 모서리 들뜸 재접착 및 톤 보완.</p></article>
+  <article class="story" data-r="경기"><div class="pair"><img src="assets/case3-before.jpg" loading="lazy"><img src="assets/case3-after.jpg" loading="lazy"></div><h3>경기 카펫 A/S 사례</h3><p>구리·남양주·오산·안산 연계 마감 점검.</p></article>
+  <article class="story" data-r="춘천"><div class="pair"><img src="assets/case4-before.jpg" loading="lazy"><img src="assets/case4-after.jpg" loading="lazy"></div><h3>춘천 카펫 전체 설치 사례</h3><p>바닥 정리 후 대량 물량 일괄 시공.</p></article>
+</div><script>const cs=[...document.querySelectorAll('.chip')],ss=[...document.querySelectorAll('.story')];cs.forEach(c=>c.onclick=()=>{cs.forEach(x=>x.classList.remove('active'));c.classList.add('active');const r=c.dataset.r;ss.forEach(s=>s.hidden=r!=='ALL'&&s.dataset.r!==r)});</script></body></html>
