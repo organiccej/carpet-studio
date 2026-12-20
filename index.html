@@ -1,120 +1,582 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CARPET STUDIO | 카펫타일 보수·수리·교체·설치 (서울·경기·인천·춘천·오산·안산)</title>
-<meta name="description" content="사무실·상가 카펫타일 종류와 환경별 대응, 보수·수리·전체교체·설치·복원 기준, 견적서 양식 및 사진 견적.">
-<meta name="keywords" content="카펫타일부분교체, 사무실카펫보수, 카펫교체기준, 카펫설치기준, 카펫복원, 서울카펫, 경기카펫, 인천카펫, 춘천카펫, 오산카펫, 안산카펫">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://organiccej.github.io/carpet-studio/">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<style>
-:root{--bg:#FBFBFB;--surface:#FFFFFF;--ink:#121316;--sub:#525862;--line:#E5E7EB;--accent:#1F7F74;--max:1160px}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard Variable",Pretendard,sans-serif;word-break:keep-all}
-a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:10;background:rgba(251,251,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:14px;border:0;cursor:pointer}
-.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:44px 0}
-.slider{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#EEF1F4;max-height:380px}
-.slider img{display:none;width:100%;height:380px;object-fit:cover}.slider img.active{display:block}
-section{padding:48px 0;border-top:1px solid var(--line)}
-.meta{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--accent)}
-.grid2,.grid3,.grid4{display:grid;gap:18px}
-.grid2,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
-.pair img{width:100%;aspect-ratio:4/3;max-height:220px;object-fit:cover;border-radius:10px;background:#EAECEF}
-.list{margin:8px 0 0;padding-left:18px;color:var(--sub);font-size:14px}
-pre{white-space:pre-wrap;background:#F4F6F5;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:13px;margin:0}
-footer{padding:32px 0;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
-@media(max-width:880px){.hero,.grid2,.grid3,.grid4{grid-template-columns:1fr}.slider,.slider img{height:280px;max-height:280px}}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>올댓리페어 CARPET STUDIO | 카펫타일, 타일카펫 수리, 부분교체, 시공, 원상복구 전문</title>
+  <meta name="description" content="서울, 경기, 인천, 춘천 올댓리페어 카펫타일, 타일카펫, 사무실카펫 수리, 부분교체, 보수, 들뜸, 찢어짐, 오염교체, 철거, 사무실원상복구 전문. 타일카펫의 기능과 추천 공간, 시공 주의사항, 사진 견적 안내." />
+  <meta name="keywords" content="올댓리페어, 카펫타일, 타일카펫, 사무실카펫, 사무실카펫트, 사각카펫, 조각카펫, 카펫타일수리, 타일카펫수리, 카펫타일부분교체, 타일카펫부분교체, 카펫타일교체, 카펫타일보수, 카펫타일들뜸, 카펫타일찢어짐, 카펫타일오염교체, 카펫타일시공, 타일카펫시공, 사무실카펫시공, 카펫타일철거, 사무실카펫철거, 사무실원상복구, 사무실바닥교체, 사무실바닥수리, 공유오피스카펫, 회의실카펫, 학원카펫타일, 병원카펫타일, 복도카펫타일, 상가카펫타일, 계단카펫, 서울카펫, 경기카펫, 인천카펫, 춘천카펫" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://organiccej.github.io/carpet-studio/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="올댓리페어 CARPET STUDIO | 카펫타일 수리, 부분교체, 시공, 원상복구" />
+  <meta property="og:description" content="사무실, 학원, 공유오피스, 병원, 상가 카펫타일 부분교체, 들뜸, 오염 보수, 철거, 원상복구 전문." />
+  <meta property="og:url" content="https://organiccej.github.io/carpet-studio/" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #f8f5f0;
+      --surface: #ffffff;
+      --surface-soft: #f2ece3;
+      --line: #e4dcd0;
+      --text: #221f1c;
+      --muted: #6e655b;
+      --accent: #9a6b3e;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.68 "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; object-fit: cover; }
+
+    /* Header */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+      background: rgba(248, 245, 240, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: var(--max); margin: 0 auto; padding: 14px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { font-size: 15px; font-weight: 800; letter-spacing: 0.06em; color: var(--text); }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 20px; align-items: center; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+    nav a:hover { color: var(--text); }
+
+    /* Hero Slider (잘리지 않고 전체 표시, max-height: 360px) */
+    .hero {
+      max-width: var(--max);
+      margin: 72px auto 0;
+      padding: 20px 24px 12px;
+    }
+    .hero-frame {
+      position: relative;
+      width: 100%;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+      max-height: 360px;
+    }
+    .slide { display: none; width: 100%; text-align: center; }
+    .slide.active { display: block; }
+    .slide img {
+      width: 100%;
+      height: auto;
+      max-height: 360px;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+    .slider-dots { display: flex; gap: 8px; justify-content: center; margin-top: 12px; }
+    .dot {
+      width: 26px; height: 3px; background: var(--line);
+      cursor: pointer; border: none; transition: 0.25s;
+    }
+    .dot.active { background: var(--accent); }
+
+    .hero-content {
+      text-align: center;
+      padding: 28px 16px 8px;
+      color: var(--text);
+    }
+    .eyebrow {
+      font-size: 12px; letter-spacing: 0.14em; color: var(--accent);
+      font-weight: 700; margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 3.6vw, 38px); font-weight: 800; line-height: 1.26;
+      letter-spacing: -0.02em; margin-bottom: 12px;
+    }
+    .hero p { color: var(--muted); max-width: 680px; font-size: 15px; margin: 0 auto 22px; }
+
+    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 11px 22px; font-size: 13px; font-weight: 700;
+      border: 1px solid var(--text); transition: 0.2s; cursor: pointer;
+    }
+    .btn.primary { background: var(--text); color: #ffffff; border-color: var(--text); }
+    .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+    .btn.ghost { background: var(--surface); color: var(--text); border-color: var(--line); }
+    .btn.ghost:hover { background: var(--surface-soft); }
+
+    /* Sections */
+    section { max-width: var(--max); margin: 0 auto; padding: 64px 24px; border-top: 1px solid var(--line); }
+    .sec-head { margin-bottom: 32px; }
+    .sec-head .meta { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 6px; }
+    .sec-head h2 { font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    /* Grids & Cards */
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); padding: 24px 22px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .card .num { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 0.12em; }
+    .card h3 { font-size: 17px; font-weight: 700; }
+    .card p, .card li { font-size: 14px; color: var(--muted); }
+    .card ul { padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+
+    .mindset-box {
+      margin-top: 16px; background: var(--surface-soft); border: 1px solid var(--line);
+      border-left: 3px solid var(--accent); padding: 22px 26px;
+    }
+    .mindset-box h3 { font-size: 16px; margin-bottom: 6px; }
+    .mindset-box p { font-size: 14px; color: var(--muted); }
+
+    /* Keyword Tags */
+    .kw-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .kw-tag {
+      font-size: 12px; color: var(--muted); background: var(--surface);
+      border: 1px solid var(--line); padding: 5px 11px;
+    }
+
+    /* Cases */
+    .case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .case-card { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+    .ba-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--line); }
+    .ba-item { position: relative; aspect-ratio: 4/3; background: var(--surface-soft); }
+    .ba-item img { height: 100%; }
+    .ba-tag {
+      position: absolute; top: 8px; left: 8px; font-size: 10px; font-weight: 700;
+      letter-spacing: 0.1em; padding: 3px 7px; background: rgba(34, 31, 28, 0.78); color: #fff;
+    }
+    .case-body { padding: 18px 20px; }
+    .case-body h3 { font-size: 17px; margin-bottom: 6px; }
+    .case-body p { font-size: 13px; color: var(--muted); }
+
+    /* Board (#board) */
+    .board-list { list-style: none; border-top: 1px solid var(--line); background: var(--surface); }
+    .board-list li { border-bottom: 1px solid var(--line); }
+    .board-list a {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 18px 16px; transition: background 0.2s;
+    }
+    .board-list a:hover { background: var(--surface-soft); }
+    .board-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .board-tag {
+      font-size: 11px; font-weight: 700; color: var(--accent);
+      background: var(--bg); border: 1px solid var(--line); padding: 2px 8px; white-space: nowrap;
+    }
+    .board-title { font-size: 15px; font-weight: 600; color: var(--text); }
+    .board-date { font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+    /* FAQ (#faq) */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item { background: var(--surface); border: 1px solid var(--line); }
+    .faq-item summary {
+      list-style: none; cursor: pointer; padding: 18px 22px;
+      font-size: 15px; font-weight: 600; display: flex; justify-content: space-between; align-items: center;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: "+"; color: var(--accent); font-size: 18px; }
+    .faq-item[open] summary::after { content: "-"; }
+    .faq-item p {
+      padding: 14px 22px 20px; font-size: 14px; color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+
+    /* Quick Quote (#quick-quote) */
+    .contact-box {
+      background: var(--surface); border: 1px solid var(--line);
+      padding: 36px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 36px;
+    }
+    .phone-big { font-size: 26px; font-weight: 800; color: var(--accent); letter-spacing: 0.03em; margin: 10px 0 6px; display: inline-block; }
+    .quote-form { display: flex; flex-direction: column; gap: 12px; }
+    .quote-form label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    .quote-form input, .quote-form select, .quote-form textarea {
+      width: 100%; background: var(--bg); border: 1px solid var(--line); color: var(--text);
+      padding: 11px 14px; font-size: 14px; font-family: inherit;
+    }
+    .quote-form input:focus, .quote-form select:focus, .quote-form textarea:focus {
+      outline: none; border-color: var(--accent);
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    footer {
+      border-top: 1px solid var(--line); padding: 32px 24px;
+      background: var(--surface-soft); color: var(--muted); font-size: 13px;
+    }
+    .foot-wrap {
+      max-width: var(--max); margin: 0 auto;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3, .grid-2, .case-grid, .contact-box, .form-row { grid-template-columns: 1fr; }
+      .board-list a { flex-direction: column; align-items: flex-start; gap: 6px; }
+    }
+    @media (max-width: 600px) {
+      nav { gap: 12px; font-size: 12px; }
+      .grid-4 { grid-template-columns: 1fr; }
+      .hero-frame, .slide img { max-height: 260px; }
+      .contact-box { padding: 24px 20px; }
+    }
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-  <a href="./" style="font-weight:900;letter-spacing:.08em">CARPET STUDIO</a>
-  <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
-    <a href="#env">종류·환경</a><a href="#cases">4가지 사례</a><a href="board.html">기준 게시판</a><a href="carpet-archive.html">아카이브</a>
-    <a class="btn" href="#quote-box">견적 바로가기</a>
-  </div>
-</div></header>
 
-<main class="wrap">
-  <section class="hero" style="border-top:0">
+<header>
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">올댓<span>리페어</span> · CARPET STUDIO</a>
+    <nav>
+      <a href="#guide">카펫타일 안내</a>
+      <a href="#services">시공영역</a>
+      <a href="#cases">시공사례</a>
+      <a href="#board">게시판</a>
+      <a href="carpet-studio-archive.html">아카이브</a>
+      <a href="#quick-quote">견적문의</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-frame" id="slider">
+    <div class="slide active"><img src="assets/slide1.png" alt="카펫타일 부분교체 및 사무실카펫 시공 현장" /></div>
+    <div class="slide"><img src="assets/slide2.png" alt="타일카펫 들뜸 수리 및 오염교체" loading="lazy" /></div>
+    <div class="slide"><img src="assets/slide3.png" alt="공유오피스, 회의실, 학원 카펫타일 시공" loading="lazy" /></div>
+    <div class="slide"><img src="assets/slide4.png" alt="사무실카펫 철거 및 원상복구" loading="lazy" /></div>
+  </div>
+  <div class="slider-dots" id="dots"></div>
+  <div class="hero-content">
+    <div class="eyebrow">SEOUL, GYEONGGI, INCHEON, CHUNCHEON</div>
+    <h1>사무실, 상가 카펫타일,<br />전체 철거보다 필요한 장수만 정확히.</h1>
+    <p>서울, 경기, 인천, 춘천 현장을 기준으로 카펫타일수리, 타일카펫부분교체, 들뜸과 찢어짐 보수, 사무실카펫시공, 철거 및 사무실원상복구 기준을 안내합니다.</p>
+    <div class="btn-row">
+      <a href="#quick-quote" class="btn primary">문자 견적 바로 보내기</a>
+      <a href="carpet-studio-archive.html" class="btn ghost">시공 아카이브 보기</a>
+    </div>
+  </div>
+</div>
+
+<!-- 타일카펫이란 무엇인가 / 기능 / 추천 공간 / 시공 시 주의사항 -->
+<section id="guide">
+  <div class="sec-head">
+    <div class="meta">CARPET TILE GUIDE</div>
+    <h2>타일카펫(카펫타일)이란 무엇이고 어디에 효과적일까요</h2>
+    <p>사각카펫, 조각카펫으로도 불리는 카펫타일은 오염이나 파손된 한 장만 골라 바꿀 수 있는 실용적인 바닥재입니다.</p>
+  </div>
+  <div class="grid-3">
+    <article class="card">
+      <div class="num">DEFINITION &amp; FUNCTION</div>
+      <h3>핵심 기능</h3>
+      <p>보행 시 소음을 줄이는 흡음 효과, 바닥 냉기 완화, 미끄럼 방지, 정전기 억제 기능이 뛰어납니다. 무엇보다 한 장 단위로 분리되는 구조 덕분에 카펫타일오염교체, 카펫타일찢어짐 복구, 바닥 배선(전선) 점검이 매우 편합니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">RECOMMENDED SPACES</div>
+      <h3>추천 공간</h3>
+      <p>회사 사무실카펫, 공유오피스카펫, 회의실카펫, 학원카펫타일, 병원카펫타일, 복도카펫타일, 상가카펫타일, 계단카펫처럼 유동 인구가 많고 부분 보수나 하부 배선 관리가 잦은 공간에 가장 효과적입니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">CAUTION</div>
+      <h3>시공 시 주의사항</h3>
+      <p>기존 바닥면의 수평과 습기, 본드(점착제) 잔여물 제거가 기본입니다. 파일 결 방향(화살표)을 맞추지 않으면 같은 제품도 색이 달라 보이며, 로트 차이와 사용감에 따른 톤 차이를 미리 확인해야 합니다.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 전문 시공 영역 (4단 카드) -->
+<section id="services">
+  <div class="sec-head">
+    <div class="meta">SERVICES</div>
+    <h2>전문 시공 영역</h2>
+    <p>현장 상태와 영업 동선에 맞춰 부분 보수부터 전체 시공, 원상복구까지 진행합니다.</p>
+  </div>
+  <div class="grid-4">
+    <article class="card">
+      <div class="num">01</div>
+      <h3>카펫타일 부분교체, 수리</h3>
+      <p>커피나 음료 얼룩으로 인한 카펫타일오염교체, 의자 바퀴에 의한 카펫타일찢어짐, 모서리 카펫타일들뜸 구간만 선별해 교체합니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">02</div>
+      <h3>사무실, 상가 신규 시공</h3>
+      <p>회사 사무실카펫시공, 공유오피스카펫, 회의실카펫, 학원카펫타일, 병원카펫타일 등 공간 성격에 맞춘 결 정렬과 마감을 진행합니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">03</div>
+      <h3>복도, 계단 특수 보수</h3>
+      <p>통행량이 집중되는 복도카펫타일과 계단카펫은 밀림과 안전사고를 막기 위해 점착 상태와 논슬립 마감을 함께 점검합니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">04</div>
+      <h3>철거 및 사무실 원상복구</h3>
+      <p>계약 종료에 따른 카펫타일철거, 사무실카펫철거, 본드 제거, 사무실원상복구, 사무실바닥교체와 전자세금계산서 발행을 지원합니다.</p>
+    </article>
+  </div>
+  <div class="kw-wrap" aria-label="주요 작업 키워드">
+    <span class="kw-tag">카펫타일</span>
+    <span class="kw-tag">타일카펫</span>
+    <span class="kw-tag">사무실카펫</span>
+    <span class="kw-tag">사무실카펫트</span>
+    <span class="kw-tag">사각카펫</span>
+    <span class="kw-tag">조각카펫</span>
+    <span class="kw-tag">카펫타일수리</span>
+    <span class="kw-tag">타일카펫수리</span>
+    <span class="kw-tag">카펫타일부분교체</span>
+    <span class="kw-tag">타일카펫부분교체</span>
+    <span class="kw-tag">카펫타일교체</span>
+    <span class="kw-tag">카펫타일보수</span>
+    <span class="kw-tag">카펫타일들뜸</span>
+    <span class="kw-tag">카펫타일찢어짐</span>
+    <span class="kw-tag">카펫타일오염교체</span>
+    <span class="kw-tag">카펫타일시공</span>
+    <span class="kw-tag">타일카펫시공</span>
+    <span class="kw-tag">사무실카펫시공</span>
+    <span class="kw-tag">카펫타일철거</span>
+    <span class="kw-tag">사무실카펫철거</span>
+    <span class="kw-tag">사무실원상복구</span>
+    <span class="kw-tag">사무실바닥교체</span>
+    <span class="kw-tag">사무실바닥수리</span>
+    <span class="kw-tag">공유오피스카펫</span>
+    <span class="kw-tag">회의실카펫</span>
+    <span class="kw-tag">학원카펫타일</span>
+    <span class="kw-tag">병원카펫타일</span>
+    <span class="kw-tag">복도카펫타일</span>
+    <span class="kw-tag">상가카펫타일</span>
+    <span class="kw-tag">계단카펫</span>
+  </div>
+</section>
+
+<!-- 왜 올댓리페어에 맡겨야 할까요 -->
+<section id="why-us">
+  <div class="sec-head">
+    <div class="meta">TRUST &amp; CRITERIA</div>
+    <h2>왜 올댓리페어에 맡겨야 할까요</h2>
+    <p>무조건 전체 교체를 권하지 않고, 부분교체와 전체 시공, 원상복구 기준점을 투명하게 안내합니다.</p>
+  </div>
+  <div class="grid-3">
+    <article class="card">
+      <div class="num">PRINCIPLE 01</div>
+      <h3>필요한 장수만 정직하게</h3>
+      <p>오염되거나 들뜬 몇 장 때문에 사무실 전체를 뜯을 필요는 없습니다. 여유 자재 유무와 유사 톤 매칭 가능 여부를 먼저 확인합니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">PRINCIPLE 02</div>
+      <h3>결 방향과 점착 기본기</h3>
+      <p>바닥 먼지와 들뜸 원인을 정리하고 결 방향을 정확히 맞춰 재시공해, 작업 후 다시 벌어지거나 이질감이 커지는 문제를 줄입니다.</p>
+    </article>
+    <article class="card">
+      <div class="num">PRINCIPLE 03</div>
+      <h3>투명한 견적과 증빙</h3>
+      <p>서울, 경기, 인천, 춘천 출장 기준 1식 견적, 추가금 조건을 사전 안내하며 필요시 전후 사진대지와 전자세금계산서를 발행합니다.</p>
+    </article>
+  </div>
+  <div class="mindset-box">
+    <h3>현장을 대하는 마음가짐</h3>
+    <p>사무실, 학원, 병원, 공유오피스는 매일 사람이 머물고 일하는 공간입니다. 업무나 수업에 지장을 줄이기 위해 사전에 범위를 정확히 파악하고, 깔끔한 마감과 뒷정리까지 책임감 있게 진행합니다.</p>
+  </div>
+</section>
+
+<!-- 대표 시공 사례 (기존 case1~4 전후 사진 그대로 유지) -->
+<section id="cases">
+  <div class="sec-head">
+    <div class="meta">4 CASE BREAKDOWN</div>
+    <h2>대표 시공 사례</h2>
+    <p>실제 현장의 작업 전후 비교입니다. 더 많은 기록은 아카이브에서 확인할 수 있습니다.</p>
+  </div>
+  <div class="case-grid">
+    <article class="card">
+      <div class="ba-wrap">
+        <div class="ba-item"><span class="ba-tag">BEFORE</span><img src="assets/case1-before.jpg" alt="카펫타일 부분교체 전" loading="lazy" /></div>
+        <div class="ba-item"><span class="ba-tag">AFTER</span><img src="assets/case1-after.jpg" alt="카펫타일 부분교체 후" loading="lazy" /></div>
+      </div>
+      <div class="case-body">
+        <h3>1. 카펫타일 부분교체</h3>
+        <p>오염, 찢어짐, 들뜸이 생긴 타일만 선별해 교체하고 주변 결 방향을 맞춰 복구합니다.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ba-wrap">
+        <div class="ba-item"><span class="ba-tag">BEFORE</span><img src="assets/case2-before.jpg" alt="사무실카펫 보수 전" loading="lazy" /></div>
+        <div class="ba-item"><span class="ba-tag">AFTER</span><img src="assets/case2-after.jpg" alt="사무실카펫 보수 후" loading="lazy" /></div>
+      </div>
+      <div class="case-body">
+        <h3>2. 오염 및 들뜸 보수</h3>
+        <p>기존 사용감과 톤 차이를 고려해 이질감을 줄이고 점착 상태를 다시 잡아 안정화합니다.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ba-wrap">
+        <div class="ba-item"><span class="ba-tag">BEFORE</span><img src="assets/case3-before.jpg" alt="사무실카펫 신규시공 전" loading="lazy" /></div>
+        <div class="ba-item"><span class="ba-tag">AFTER</span><img src="assets/case3-after.jpg" alt="사무실카펫 신규시공 후" loading="lazy" /></div>
+      </div>
+      <div class="case-body">
+        <h3>3. 사무실, 학원 신규 시공</h3>
+        <p>바닥 평탄화와 기준선 세팅을 거쳐 회의실, 공유오피스, 학원 공간에 깔끔하게 시공합니다.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ba-wrap">
+        <div class="ba-item"><span class="ba-tag">BEFORE</span><img src="assets/case4-before.jpg" alt="사무실카펫 철거 전" loading="lazy" /></div>
+        <div class="ba-item"><span class="ba-tag">AFTER</span><img src="assets/case4-after.jpg" alt="사무실원상복구 후" loading="lazy" /></div>
+      </div>
+      <div class="case-body">
+        <h3>4. 철거 및 원상복구</h3>
+        <p>퇴거 일정에 맞춰 카펫타일철거, 폐기물 처리, 바닥 정리를 일괄 진행합니다.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- #board 현장 시공 게시판 -->
+<section id="board">
+  <div class="sec-head">
+    <div class="meta">FIELD BOARD</div>
+    <h2>현장 시공 게시판</h2>
+    <p>지역별 카펫타일수리, 타일카펫부분교체, 사무실원상복구 작업 기록이 누적됩니다.</p>
+  </div>
+  <ul class="board-list">
+    <li>
+      <a href="carpet-studio-archive.html">
+        <div class="board-left">
+          <span class="board-tag">아카이브</span>
+          <span class="board-title">카펫타일 부분교체, 보수, 신규시공, 원상복구 대표 사례 모아보기</span>
+        </div>
+        <span class="board-date">2026-12-20</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+<!-- #faq 자주 묻는 질문 -->
+<section id="faq">
+  <div class="sec-head">
+    <div class="meta">FAQ</div>
+    <h2>자주 묻는 질문</h2>
+    <p>금액 기준, 부분교체 대 전체 교체 기준, 종목별로 많이 물어보시는 내용을 정리했습니다.</p>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item" open>
+      <summary>Q. 카펫타일 부분교체와 전체 교체 비용은 어떤 기준으로 달라지나요?</summary>
+      <p>교체할 장수와 면적, 기존 여유 자재 보유 여부, 본드 제거 및 바닥 정리 범위, 철거 폐기물 반출량, 야간 및 주말 작업 여부에 따라 달라집니다. 사진 2~3장과 대략적인 면적을 보내주시면 방문 전 예상 범위를 먼저 안내해 드립니다.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Q. 부분교체로 될까요, 아니면 전체 교체해야 할까요?</summary>
+      <p>오염, 찢어짐, 들뜸이 일부 구간에 국한되어 있고 기존 바닥 상태가 양호하다면 카펫타일부분교체가 경제적입니다. 반대로 전체적으로 올이 풀리고 변색과 냄새가 심하거나 절반 이상 손상된 경우에는 전체 교체가 유리합니다.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Q. 회사에 여분의 조각카펫이 없는데도 부분 수리가 가능한가요?</summary>
+      <p>가능합니다. 기존 제품의 품번을 확인하거나 가장 비슷한 색상과 패턴의 사각카펫으로 매칭해 교체합니다. 다만 생산 시점(로트)과 기존 사용감 때문에 미세한 톤 차이는 생길 수 있습니다.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Q. 사무실, 학원, 병원은 업무 시간 외나 주말 작업도 되나요?</summary>
+      <p>네, 사전 일정 조율을 통해 영업 및 수업에 지장이 없도록 진행합니다. 원상복구나 대면적 시공 시 전자세금계산서와 전후 사진대지도 함께 발행해 드립니다.</p>
+    </details>
+  </div>
+</section>
+
+<!-- #quick-quote 문자 견적 요청 + 전화 상담 -->
+<section id="quick-quote">
+  <div class="contact-box">
     <div>
-      <div class="meta">CARPET STUDIO · 마이홈 리페어 랩 / 올댓 리페어랩</div>
-      <h1 style="margin:8px 0 14px;font-size:clamp(28px,4.2vw,44px);line-height:1.18">카펫 오염·눌림,<br>전층 철거보다 구역 진단부터.</h1>
-      <p style="color:var(--sub);margin:0 0 20px">서울·경기·인천·춘천·오산·안산 오피스·상가 카펫 현장을 기준으로 보수·수리·전체교체·설치·복원 기준과 견적 양식을 정리했습니다.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" href="#quote-box">견적서 양식·문자</a>
-        <a class="btn ghost" href="board.html">장문 기준 게시판</a>
-        <a class="btn ghost" href="carpet-archive.html">스토리 아카이브</a>
+      <div class="meta" style="color:var(--accent);font-size:12px;font-weight:700;letter-spacing:0.12em;">QUICK QUOTE</div>
+      <h3 style="font-size:22px;margin:8px 0 10px;">문자 견적 요청 및 전화 상담</h3>
+      <p style="font-size:14px;color:var(--muted);margin-bottom:14px;">항목을 입력하고 버튼을 누르면 문자 앱이 자동으로 열립니다. 현장 사진 2~3장을 함께 첨부해 보내주시면 가장 빠르고 정확하게 안내해 드립니다.</p>
+      <a href="tel:010-8145-5425" class="phone-big">010-8145-5425</a>
+      <p style="font-size:14px;color:var(--muted);">이메일: eunjong88@naver.com<br />출장 지역: 서울, 경기, 인천, 춘천</p>
+      <div class="btn-row" style="justify-content:flex-start;margin-top:18px;">
+        <a href="tel:010-8145-5425" class="btn ghost">바로 전화 상담</a>
       </div>
     </div>
-    <div class="slider" id="slider">
-      <img class="active" src="assets/slide1.png" alt="카펫 슬라이드 1">
-      <img src="assets/slide2.png" alt="카펫 슬라이드 2" loading="lazy">
-      <img src="assets/slide3.png" alt="카펫 슬라이드 3" loading="lazy">
-      <img src="assets/slide4.png" alt="카펫 슬라이드 4" loading="lazy">
-    </div>
-  </section>
-
-  <section id="env">
-    <div class="meta">TYPE · ENVIRONMENT · ACTION</div><h2 style="margin:4px 0 16px">카펫 종류·환경과 상황별 대응</h2>
-    <div class="grid2">
-      <article class="card"><h3>타일카펫 (오피스·회의실)</h3><ul class="list"><li><strong>상황:</strong> 커피·음료 얼룩, 의자 캐스터 눌림</li><li><strong>대응:</strong> 오염·눌림 장만 부분교체, 동일 톤 매칭</li></ul></article>
-      <article class="card"><h3>루프·컷파일 카펫 (매장·라운지)</h3><ul class="list"><li><strong>상황:</strong> 보풀 발생, 결 방향 틀어짐</li><li><strong>대응:</strong> 파일 방향 확인 후 조색교체·부분보수</li></ul></article>
-      <article class="card"><h3>노후 접착·배면 박리 환경</h3><ul class="list"><li><strong>상황:</strong> 모서리 말림, 분진·냄새 유입</li><li><strong>대응:</strong> 잔여 풀 정리 후 신규설치 전환</li></ul></article>
-      <article class="card"><h3>전층·원상복구 현장</h3><ul class="list"><li><strong>상황:</strong> 임대차 종료, 야간·주말 마감</li><li><strong>대응:</strong> 구역별 대량 설치 및 증빙 서류 발행</li></ul></article>
-    </div>
-  </section>
-
-  <section id="cases">
-    <div class="meta">4 CASE BREAKDOWN</div><h2 style="margin:4px 0 16px">시공 케이스 4가지 (2000×2000 축소 비교)</h2>
-    <div class="grid4">
-      <article class="card"><div class="pair"><img src="assets/case1-before.jpg" alt="부분교체 전" loading="lazy"><img src="assets/case1-after.jpg" alt="부분교체 후" loading="lazy"></div><h3>1. 부분교체</h3><p style="margin:0;color:var(--sub);font-size:14px">얼룩·찢김이 발생한 타일만 선별 교체해 업무 공백을 줄입니다.</p></article>
-      <article class="card"><div class="pair"><img src="assets/case2-before.jpg" alt="조색교체 전" loading="lazy"><img src="assets/case2-after.jpg" alt="조색교체 후" loading="lazy"></div><h3>2. 조색교체</h3><p style="margin:0;color:var(--sub);font-size:14px">조명과 사용 톤에 가까운 자재로 패치 경계를 완화합니다.</p></article>
-      <article class="card"><div class="pair"><img src="assets/case3-before.jpg" alt="신규설치 전" loading="lazy"><img src="assets/case3-after.jpg" alt="신규설치 후" loading="lazy"></div><h3>3. 신규설치</h3><p style="margin:0;color:var(--sub);font-size:14px">접착제 잔여물 제거와 평탄화 후 전면 세팅합니다.</p></article>
-      <article class="card"><div class="pair"><img src="assets/case4-before.jpg" alt="대량 설치 전" loading="lazy"><img src="assets/case4-after.jpg" alt="대량 설치 후" loading="lazy"></div><h3>4. 대량 설치</h3><p style="margin:0;color:var(--sub);font-size:14px">다층·대형 면적 물량을 묶어 일정·단가 변동을 줄입니다.</p></article>
-    </div>
-  </section>
-
-  <section>
-    <div class="meta">TRUST · CAUTION · CRITERIA</div><h2 style="margin:4px 0 16px">우리의 신뢰 · 타업체 차이 · 주의사항 · 기준점</h2>
-    <div class="grid2">
-      <article class="card"><h3>우리의 신뢰 &amp; 타업체 차이</h3><p style="margin:0;color:var(--sub);font-size:14px">전층 교체를 먼저 강요하지 않고 보수·수리·교체 기준점을 비교합니다. 전·중·후 사진 대지와 전자세금계산서를 발행합니다.</p></article>
-      <article class="card"><h3>견적 시 제공해 드리는 것</h3><p style="margin:0;color:var(--sub);font-size:14px">품목, 사유, 보수/수리/교체 구분, 서울·경기·인천·춘천·오산·안산 출장 기준 1식 견적 및 추가금 발생 조건을 안내합니다.</p></article>
-      <article class="card"><h3>시공업체 선정 주의사항</h3><p style="margin:0;color:var(--sub);font-size:14px">평당 단가만 보지 말고 로트 번호 일치, 접착제 종류, 폐기물 처리 포함 여부, A/S 범위를 확인하세요.</p></article>
-      <article class="card"><h3>시공 내용 주의사항</h3><p style="margin:0;color:var(--sub);font-size:14px">단종 품목은 톤 차이가 생길 수 있으며 습식 세정 후 완전 건조가 필요합니다. <a href="board.html" style="color:var(--accent);font-weight:700">기준 게시판 →</a></p></article>
-    </div>
-    <div id="quote-box" class="card" style="margin-top:18px">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
-        <strong>카펫 견적서 양식 (복사 / 문자 전송)</strong>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <button class="btn ghost" type="button" id="copy-quote">양식 복사</button>
-          <a class="btn" id="sms-quote" href="sms:010-8145-5425">문자 견적 보내기</a>
-          <a class="btn ghost" href="tel:010-8145-5425">010-8145-5425</a>
+    <form class="quote-form" onsubmit="sendSmsQuote(event)">
+      <div class="form-row">
+        <div>
+          <label for="q-area">현장 지역 (구, 동까지)</label>
+          <input type="text" id="q-area" placeholder="예: 서울 강남구 역삼동" required />
+        </div>
+        <div>
+          <label for="q-type">작업 품목 선택</label>
+          <select id="q-type" required>
+            <option value="카펫타일 부분교체">카펫타일 부분교체</option>
+            <option value="들뜸, 찢어짐, 오염 보수">들뜸, 찢어짐, 오염 보수</option>
+            <option value="사무실, 학원 카펫타일 시공">사무실, 학원 카펫타일 시공</option>
+            <option value="복도, 계단 카펫 보수">복도, 계단 카펫 보수</option>
+            <option value="카펫타일 철거 및 원상복구">카펫타일 철거 및 원상복구</option>
+            <option value="기타 문의">기타 문의</option>
+          </select>
         </div>
       </div>
-      <pre id="quote-text">[CARPET STUDIO 견적 요청]
-1. 품목: 타일카펫 / 루프파일 / 기타
-2. 지역: 서울 / 경기 / 인천 / 춘천 / 오산 / 안산
-3. 상태·사유: 얼룩 / 눌림 / 찢김 / 박리
-4. 희망 방향: 보수 / 수리 / 교체 / 전체교체 / 진단 후 결정
-5. 증빙: 전자세금계산서 / 전후 사진대지</pre>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px"><span>CARPET STUDIO · 010-8145-5425</span><a href="carpet-archive.html">아카이브 →</a></div></footer>
+      <div>
+        <label for="q-size">대략적인 면적 또는 장수</label>
+        <input type="text" id="q-size" placeholder="예: 약 20평, 또는 500x500mm 10장" />
+      </div>
+      <div>
+        <label for="q-memo">현재 증상 및 요청 내용</label>
+        <textarea id="q-memo" rows="3" placeholder="예: 회의실 카펫타일 들뜸과 커피 오염으로 부분 교체 희망, 여분 자재 없음" required></textarea>
+      </div>
+      <button type="submit" class="btn primary" style="width:100%;">문자 견적 요청하기</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-wrap">
+    <span>© 2026 올댓리페어 CARPET STUDIO | 대표 차은종 | 010-8145-5425 | eunjong88@naver.com</span>
+    <a href="carpet-studio-archive.html">시공 아카이브 →</a>
+  </div>
+</footer>
+
 <script>
-const s=[...document.querySelectorAll('#slider img')];let i=0;setInterval(()=>{s[i].classList.remove('active');i=(i+1)%s.length;s[i].classList.add('active')},3600);
-const txt=document.getElementById('quote-text').innerText;
-document.getElementById('sms-quote').href='sms:010-8145-5425?body='+encodeURIComponent(txt);
-document.getElementById('copy-quote').onclick=()=>navigator.clipboard?.writeText(txt);
+  const slides = document.querySelectorAll('#slider .slide');
+  const dotsWrap = document.getElementById('dots');
+  let idx = 0;
+
+  slides.forEach((_, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'dot' + (i === 0 ? ' active' : '');
+    b.onclick = () => goSlide(i);
+    dotsWrap.appendChild(b);
+  });
+
+  const dots = document.querySelectorAll('.dot');
+  function goSlide(n) {
+    slides[idx].classList.remove('active');
+    dots[idx].classList.remove('active');
+    idx = n;
+    slides[idx].classList.add('active');
+    dots[idx].classList.add('active');
+  }
+  setInterval(() => goSlide((idx + 1) % slides.length), 4500);
+
+  function sendSmsQuote(e) {
+    e.preventDefault();
+    const area = document.getElementById('q-area').value.trim();
+    const type = document.getElementById('q-type').value;
+    const size = document.getElementById('q-size').value.trim() || '사진 참고';
+    const memo = document.getElementById('q-memo').value.trim();
+
+    const msg =
+      `[올댓리페어 CARPET STUDIO 견적 문의]\n` +
+      `- 지역: ${area}\n` +
+      `- 품목: ${type}\n` +
+      `- 면적/장수: ${size}\n` +
+      `- 증상: ${memo}\n` +
+      `(현장 사진 함께 첨부합니다)`;
+
+    const phone = '01081455425';
+    const ua = navigator.userAgent.toLowerCase();
+    const sep = ua.indexOf('iphone') > -1 || ua.indexOf('ipad') > -1 ? '&' : '?';
+    window.location.href = `sms:${phone}${sep}body=${encodeURIComponent(msg)}`;
+  }
 </script>
 </body>
 </html>
